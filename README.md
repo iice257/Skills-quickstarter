@@ -1,6 +1,9 @@
 # Skill Starter Pack - AI agent/harness essentials
 
 > [!NOTE]
+> **Release note, 29 Nov 2026: new pack, motion design.**
+> - [`motion-design`](https://github.com/iice257/Skills-quickstarter/tree/main/all/motion-design): the 15-skill pipeline I use to make launch films, promos, reels, explainers and animated UI demos with an agent. Brief, URL, script or reference clip in; a storyboard, an HTML timeline and a frame-perfect MP4 out. Built on [HyperFrames](https://github.com/heygen-com/hyperframes) plus [`stageshow`](https://github.com/benjitaylor/skills) for faux product UI.
+>
 > **Release note, 9 Nov 2026: new original pack.**
 > - [`sensory`](https://github.com/iice257/Skills-quickstarter/tree/main/all/sensory): prototype before you build. [`visual-brainstorming`](https://github.com/iice257/Skills-quickstarter/tree/main/all/sensory/visual-brainstorming) mocks up 3-5 side-by-side options from your project's real fonts, tokens and images; [`sound-brainstorming`](https://github.com/iice257/Skills-quickstarter/tree/main/all/sensory/sound-brainstorming) synthesises 3-5 Web Audio candidates you can play in context. Pick or remix, then the agent builds the winner.
 >
@@ -27,6 +30,7 @@ Paste the command that matches what you want into your AI agent.
 | Lightweight quickstart | Small starter setup without installing everything. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/lightweight-quickstart` |
 | Web development setup | Frontend, design, browser testing, CI, and deployment. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/web-development-setup` |
 | Full startup | Installs the full skill catalog. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/full-startup` |
+| Motion design | Launch films, promos, reels and animated UI demos, rendered to MP4. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/all/motion-design` |
 | Favourites | Installs the current capped favourites shortlist. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/favourites` |
 | Reccomended | Installs 15 broad all-round dev workflow skills with category spread. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/reccomended` |
 | My originals | Installs my originals/custom skills. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/originals` |
@@ -67,6 +71,7 @@ After installing skills in Codex, restart Codex so the new skills are picked up.
 | Deployment | Vercel, Netlify, and deploy-readiness workflows. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/deployment) |
 | Cybersec | Security review, ownership mapping, CI, and browser verification. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/cybersec) |
 | Content media | Images, speech, transcription, screenshots, and publishing. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/content-media) |
+| Motion design | Launch films, promos, reels, explainers and animated UI demos. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/motion-design) |
 | Documents office | Documents, PDFs, and transcription-heavy work. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/documents-office) |
 | AI API | Gemini, image generation, speech, and transcription APIs. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/ai-api) |
 | Mobile desktop | WinUI, iOS-adjacent MCP references, screenshots, and app workflows. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/mobile-desktop) |
@@ -106,7 +111,7 @@ If pointed to the README and not a folder, first ask what they are setting up.
 Ask them to answer one of two questions:
 
 1. Whether they want a focused category, favourites, reccomended, my originals, provider packs, specific skills, MCP config references, or everything. For focused categories, list a few options such as web development, design/UI, debugging, GitHub CI, deployment, cybersec, OpenAI official, Claude Code, Gemini, and Cursor.
-2. What kind of work they do most, or currently plan to do: web development, design/UI, debugging, GitHub CI, deployment, cybersec, content/media, documents, AI APIs, mobile/desktop, planning/productivity, OpenAI official skills, Claude Code skills, Gemini skills, or Cursor rules.
+2. What kind of work they do most, or currently plan to do: web development, design/UI, debugging, GitHub CI, deployment, cybersec, content/media, motion design, documents, AI APIs, mobile/desktop, planning/productivity, OpenAI official skills, Claude Code skills, Gemini skills, or Cursor rules.
 
 From their answer, recommend and install one or more matching categories from `categories/` and show the skills included.
 

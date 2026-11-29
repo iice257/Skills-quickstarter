@@ -26,7 +26,8 @@ import {
   Network,
   Ship,
   Brain,
-  AudioWaveform
+  AudioWaveform,
+  Clapperboard
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
@@ -231,6 +232,15 @@ export const scenarios: Scenario[] = [
     includes: ["imagegen", "speech", "transcribe", "x-publisher"]
   },
   {
+    name: "Motion design",
+    description: "Launch films, promos, reels, explainers and UI demos.",
+    href: `${repoUrl}/tree/main/categories/motion-design`,
+    icon: Clapperboard,
+    command: installCommand("tree/main/categories/motion-design"),
+    summary: "Installs the HyperFrames motion pipeline: storyboard, animate, score and render videos to MP4.",
+    includes: ["hyperframes", "product-launch-video", "media-use", "stageshow"]
+  },
+  {
     name: "Documents office",
     description: "Documents, PDFs, and transcription-heavy work.",
     href: `${repoUrl}/tree/main/categories/documents-office`,
@@ -369,10 +379,10 @@ export const favorites = [
 ];
 
 export const releaseNote = {
-  id: "2026-11-09-sensory",
-  date: "9 Nov 2026",
-  title: "New original: sensory",
-  text: "Visual and sound brainstorming. Your agent mocks up 3-5 options from your project's real assets, or synthesises sounds you can play, before it touches any code."
+  id: "2026-11-29-motion-design",
+  date: "29 Nov 2026",
+  title: "New pack: motion design",
+  text: "The 15-skill pipeline I use to make launch films, promos, reels and animated UI demos. Brief, URL or reference clip in; storyboard, HTML timeline and a frame-perfect MP4 out."
 };
 
 export const orchestrateV2 = {
@@ -419,9 +429,19 @@ export const orchestrateV2 = {
 };
 
 export const orchestrationCopy =
-  "Four originals for how I run agents: sensory mocks up visuals and sounds to pick from before anything gets built, deep-think pressure-tests a design before you commit to it, orchestrate splits the work across model tiers with line-manager review, and ship commits, merges and deploys in one step.";
+  "Motion design is the new pack: brief in, frame-perfect film out. Alongside it, four originals for how I run agents: sensory mocks up visuals and sounds to pick from before anything gets built, deep-think pressure-tests a design before you commit to it, orchestrate splits the work across model tiers with line-manager review, and ship commits, merges and deploys in one step.";
 
 export const newSkills = [
+  {
+    name: "Motion design",
+    description: "Brief in, film out: launch films, promos, reels and animated UI demos, rendered to MP4.",
+    href: `${repoUrl}/tree/main/all/motion-design`,
+    icon: Clapperboard,
+    command: installCommand("tree/main/all/motion-design"),
+    summary:
+      "Fifteen skills that run as one pipeline. Hand the agent a brief, a product URL, a script or a reference clip: it storyboards first, builds each scene as HTML on a paused timeline with real motion rules, camera moves, music, voiceover and grades, checks key frames, then renders a deterministic MP4. Covers launch films, custom reels, rebuilding an existing video, new episodes in a proven explainer style, and faux product UI walkthroughs. Built on HyperFrames plus stageshow.",
+    includes: ["product-launch-video", "general-video", "reverse-any-video", "stageshow", "storyboard-first", "deterministic renders"]
+  },
   {
     name: "Sensory",
     description: "See it and hear it before it's built: visual and sound brainstorming in one pack.",

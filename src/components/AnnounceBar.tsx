@@ -14,7 +14,7 @@ export function AnnounceBar() {
     >
       <span className="announce-bar-tag">New</span>
       <span className="announce-bar-text">
-        <strong>{releaseNote.title}</strong> — see it and hear it before it's built
+        <strong>{releaseNote.title}</strong> — brief in, frame-perfect film out
       </span>
       <span className="announce-bar-link">
         See the release <ArrowRight aria-hidden="true" />

@@ -23,9 +23,9 @@ export function NewSkillsSection({ multiSelect }: NewSkillsSectionProps) {
         <div>
           <span className="section-eyebrow">New in this release</span>
           <h2 id="new-title">
-            See it, hear it,
+            Brief in,
             <br />
-            then build it.
+            film out.
           </h2>
         </div>
         <p>{orchestrationCopy}</p>
