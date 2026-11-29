@@ -144,5 +144,5 @@ GitHub source checked: https://github.com/openai/skills
 Install prompt:
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/official-openai
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/official-openai
 ```

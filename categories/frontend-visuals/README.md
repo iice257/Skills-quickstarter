@@ -3,7 +3,7 @@
 Image-led frontend work, landing pages, hero sections, and visual direction.
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/categories/frontend-visuals
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/frontend-visuals
 ```
 
 | Skill | Why |

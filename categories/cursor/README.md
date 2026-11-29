@@ -5,7 +5,7 @@ Cursor official rules locations checked; no installable `SKILL.md` files were fo
 Install prompt:
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/categories/cursor
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/cursor
 ```
 
 Paths are listed in `paths.txt`.

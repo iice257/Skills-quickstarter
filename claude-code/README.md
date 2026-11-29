@@ -39,5 +39,5 @@ GitHub source checked: https://github.com/anthropics/skills
 Install prompt:
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/claude-code
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/claude-code
 ```

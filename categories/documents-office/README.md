@@ -3,7 +3,7 @@
 Documents, PDFs, and transcription-heavy office work.
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/categories/documents-office
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/documents-office
 ```
 
 | Skill | Why |

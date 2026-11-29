@@ -3,7 +3,7 @@
 AI API development and media model workflows.
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/categories/ai-api
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/ai-api
 ```
 
 | Skill | Why |

@@ -31,7 +31,7 @@ import {
 import type { LucideIcon } from "lucide-react";
 
 export const repoUrl = "https://github.com/iice257/Skills-quickstarter";
-export const commandRepoBase = "https://github.com/iice257/Skills";
+export const commandRepoBase = "https://github.com/iice257/Skills-quickstarter";
 export const githubProfileUrl = "https://github.com/iice257";
 export const xProfileUrl = "https://x.com/iice257";
 

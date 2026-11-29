@@ -12,5 +12,5 @@ Both skills follow the same flow: read the repo, ask at most three questions, ma
 Install both:
 
 ```
-$skill-starter install https://github.com/iice257/Skills/tree/main/all/sensory
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/all/sensory
 ```

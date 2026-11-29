@@ -10,7 +10,7 @@ Each category has:
 Paste a category link into your agent with `$skill-starter`, for example:
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/categories/lightweight-quickstart
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/lightweight-quickstart
 ```
 
 ## Available Bundles

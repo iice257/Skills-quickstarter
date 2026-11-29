@@ -3,7 +3,7 @@
 Deployment workflows for web projects.
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/categories/deployment
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/deployment
 ```
 
 | Skill | Why |

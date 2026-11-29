@@ -5,7 +5,7 @@ Official OpenAI skills from GitHub plus local Codex system/plugin/runtime cache 
 Install prompt:
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/categories/openai-official
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/openai-official
 ```
 
 Paths are listed in `paths.txt`.

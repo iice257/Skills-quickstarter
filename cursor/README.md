@@ -11,5 +11,5 @@ Official docs checked: https://docs.cursor.com/en/context
 Install prompt:
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/cursor
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/cursor
 ```
