@@ -3,7 +3,7 @@
 Desktop app and app-adjacent workflows.
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/categories/mobile-desktop
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/mobile-desktop
 ```
 
 | Skill | Why |

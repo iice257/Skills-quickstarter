@@ -11,7 +11,7 @@ Cursor currently uses rules and context files rather than installable Codex `SKI
 
 1. Open `paths.txt` in this folder.
 2. If it contains paths, install each skill at:
-   `https://github.com/iice257/Skills/tree/main/<path-from-paths.txt>`
+   `https://github.com/iice257/Skills-quickstarter/tree/main/<path-from-paths.txt>`
 3. If it is empty, tell the user no installable Cursor `SKILL.md` paths are currently available.
 4. Do not invent Cursor skill paths.
 5. Tell the user: `Restart Codex to pick up the new skills.`

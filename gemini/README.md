@@ -23,5 +23,5 @@ GitHub source checked: https://github.com/google-gemini/gemini-cli
 Install prompt:
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/gemini
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/gemini
 ```

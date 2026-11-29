@@ -11,7 +11,7 @@ When a user installs this pack:
 
 1. Open `paths.txt` in this folder.
 2. For each non-empty line, install the skill at:
-   `https://github.com/iice257/Skills/tree/main/<path-from-paths.txt>`
+   `https://github.com/iice257/Skills-quickstarter/tree/main/<path-from-paths.txt>`
 3. Keep going if one path fails, then report any failed paths clearly.
 4. Summarize the installed Gemini skills.
 5. Tell the user: `Restart Codex to pick up the new skills.`

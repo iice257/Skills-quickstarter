@@ -2,14 +2,14 @@
 
 > [!NOTE]
 > **Release note, 9 Nov 2026: new original pack.**
-> - [`sensory`](https://github.com/iice257/Skills/tree/main/all/sensory): prototype before you build. [`visual-brainstorming`](https://github.com/iice257/Skills/tree/main/all/sensory/visual-brainstorming) mocks up 3-5 side-by-side options from your project's real fonts, tokens and images; [`sound-brainstorming`](https://github.com/iice257/Skills/tree/main/all/sensory/sound-brainstorming) synthesises 3-5 Web Audio candidates you can play in context. Pick or remix, then the agent builds the winner.
+> - [`sensory`](https://github.com/iice257/Skills-quickstarter/tree/main/all/sensory): prototype before you build. [`visual-brainstorming`](https://github.com/iice257/Skills-quickstarter/tree/main/all/sensory/visual-brainstorming) mocks up 3-5 side-by-side options from your project's real fonts, tokens and images; [`sound-brainstorming`](https://github.com/iice257/Skills-quickstarter/tree/main/all/sensory/sound-brainstorming) synthesises 3-5 Web Audio candidates you can play in context. Pick or remix, then the agent builds the winner.
 >
 > **Release note, 7 Nov 2026: new original.**
-> - [`deep-think`](https://github.com/iice257/Skills/tree/main/all/deep-think): a five-lens first-principles pressure test for designs and plans (constraints, rebuild from zero, the architect's first rewrite, the day-one breaking test, the disappearing abstraction), gated so it only runs on expensive-to-reverse decisions. Includes an implicit-state-machine audit.
+> - [`deep-think`](https://github.com/iice257/Skills-quickstarter/tree/main/all/deep-think): a five-lens first-principles pressure test for designs and plans (constraints, rebuild from zero, the architect's first rewrite, the day-one breaking test, the disappearing abstraction), gated so it only runs on expensive-to-reverse decisions. Includes an implicit-state-machine audit.
 >
 > **Release note, 20 Oct 2026: two new originals.**
-> - [`orchestrate`](https://github.com/iice257/Skills/tree/main/all/orchestrate): run a session as a model-tiered orchestrator, with a frontier-model boss, medium executors, small-tier helpers and line-manager review.
-> - [`ship`](https://github.com/iice257/Skills/tree/main/all/ship): commit, push, merge and deploy finished work in one command.
+> - [`orchestrate`](https://github.com/iice257/Skills-quickstarter/tree/main/all/orchestrate): run a session as a model-tiered orchestrator, with a frontier-model boss, medium executors, small-tier helpers and line-manager review.
+> - [`ship`](https://github.com/iice257/Skills-quickstarter/tree/main/all/ship): commit, push, merge and deploy finished work in one command.
 
 The orchestration workflow: the frontier model is the boss and planner. It researches, writes the spec, reviews and merges, and it builds nothing. Medium agents execute the build work relentlessly until it is right. Small agents take only tiny, well-defined tasks, usually handed down by a medium agent. Every agent that has subagents is a line manager and must review their work before accepting it, so the best output comes out of each agent while tokens are spent where they count.
 
@@ -23,17 +23,17 @@ Paste the command that matches what you want into your AI agent.
 
 | Setup | What it is for | Command |
 | --- | --- | --- |
-| Guided setup | Starts from this README so the agent can ask what you need before installing. | `$skill-starter install https://github.com/iice257/Skills/readme.md` |
-| Lightweight quickstart | Small starter setup without installing everything. | `$skill-starter install https://github.com/iice257/Skills/tree/main/categories/lightweight-quickstart` |
-| Web development setup | Frontend, design, browser testing, CI, and deployment. | `$skill-starter install https://github.com/iice257/Skills/tree/main/categories/web-development-setup` |
-| Full startup | Installs the full skill catalog. | `$skill-starter install https://github.com/iice257/Skills/tree/main/categories/full-startup` |
-| Favourites | Installs the current capped favourites shortlist. | `$skill-starter install https://github.com/iice257/Skills/tree/main/favourites` |
-| Reccomended | Installs 15 broad all-round dev workflow skills with category spread. | `$skill-starter install https://github.com/iice257/Skills/tree/main/reccomended` |
-| My originals | Installs my originals/custom skills. | `$skill-starter install https://github.com/iice257/Skills/tree/main/originals` |
-| Official OpenAI | OpenAI skills from `openai/skills` plus the Codex OpenAI skills. | `$skill-starter install https://github.com/iice257/Skills/tree/main/categories/openai-official` |
-| Claude Code | Anthropic skills plus Claude Code-style skills. | `$skill-starter install https://github.com/iice257/Skills/tree/main/categories/claude-code` |
-| Gemini | Gemini CLI skills plus Gemini-related skills. | `$skill-starter install https://github.com/iice257/Skills/tree/main/categories/gemini` |
-| Cursor | Cursor rules/skill locations checked; no installable `SKILL.md` files found yet. | `$skill-starter install https://github.com/iice257/Skills/tree/main/categories/cursor` |
+| Guided setup | Starts from this README so the agent can ask what you need before installing. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/blob/main/README.md` |
+| Lightweight quickstart | Small starter setup without installing everything. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/lightweight-quickstart` |
+| Web development setup | Frontend, design, browser testing, CI, and deployment. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/web-development-setup` |
+| Full startup | Installs the full skill catalog. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/full-startup` |
+| Favourites | Installs the current capped favourites shortlist. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/favourites` |
+| Reccomended | Installs 15 broad all-round dev workflow skills with category spread. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/reccomended` |
+| My originals | Installs my originals/custom skills. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/originals` |
+| Official OpenAI | OpenAI skills from `openai/skills` plus the Codex OpenAI skills. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/openai-official` |
+| Claude Code | Anthropic skills plus Claude Code-style skills. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/claude-code` |
+| Gemini | Gemini CLI skills plus Gemini-related skills. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/gemini` |
+| Cursor | Cursor rules/skill locations checked; no installable `SKILL.md` files found yet. | `$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/cursor` |
 
 After installing skills in Codex, restart Codex so the new skills are picked up.
 
@@ -41,40 +41,40 @@ After installing skills in Codex, restart Codex so the new skills are picked up.
 
 | Folder | Purpose |
 | --- | --- |
-| [`favourites/`](https://github.com/iice257/Skills/tree/main/favourites) | Max 6 high-value skills for quick installs. |
-| [`reccomended/`](https://github.com/iice257/Skills/tree/main/reccomended) | Top 15 all-round dev workflow skills with no duplicates and broad category spread. |
-| [`originals/`](https://github.com/iice257/Skills/tree/main/originals) | My originals: skills authored/customized by me and other non-stock additions. |
-| [`all/`](https://github.com/iice257/Skills/tree/main/all) | Canonical installable copy of the core starter catalog and my non-provider skills. |
-| [`official-openai/`](https://github.com/iice257/Skills/tree/main/official-openai) | Official OpenAI skills from GitHub, including the Codex OpenAI skills. |
-| [`claude-code/`](https://github.com/iice257/Skills/tree/main/claude-code) | Anthropic GitHub skills plus Claude Code-style skills. |
-| [`gemini/`](https://github.com/iice257/Skills/tree/main/gemini) | Gemini CLI GitHub skills plus Gemini-related skills. |
-| [`cursor/`](https://github.com/iice257/Skills/tree/main/cursor) | Cursor rules/skill check notes; no installable `SKILL.md` files found yet. |
-| [`categories/`](https://github.com/iice257/Skills/tree/main/categories) | Scenario bundles for different agent setups. |
-| [`mcps/`](https://github.com/iice257/Skills/tree/main/mcps) | MCP config examples. |
+| [`favourites/`](https://github.com/iice257/Skills-quickstarter/tree/main/favourites) | Max 6 high-value skills for quick installs. |
+| [`reccomended/`](https://github.com/iice257/Skills-quickstarter/tree/main/reccomended) | Top 15 all-round dev workflow skills with no duplicates and broad category spread. |
+| [`originals/`](https://github.com/iice257/Skills-quickstarter/tree/main/originals) | My originals: skills authored/customized by me and other non-stock additions. |
+| [`all/`](https://github.com/iice257/Skills-quickstarter/tree/main/all) | Canonical installable copy of the core starter catalog and my non-provider skills. |
+| [`official-openai/`](https://github.com/iice257/Skills-quickstarter/tree/main/official-openai) | Official OpenAI skills from GitHub, including the Codex OpenAI skills. |
+| [`claude-code/`](https://github.com/iice257/Skills-quickstarter/tree/main/claude-code) | Anthropic GitHub skills plus Claude Code-style skills. |
+| [`gemini/`](https://github.com/iice257/Skills-quickstarter/tree/main/gemini) | Gemini CLI GitHub skills plus Gemini-related skills. |
+| [`cursor/`](https://github.com/iice257/Skills-quickstarter/tree/main/cursor) | Cursor rules/skill check notes; no installable `SKILL.md` files found yet. |
+| [`categories/`](https://github.com/iice257/Skills-quickstarter/tree/main/categories) | Scenario bundles for different agent setups. |
+| [`mcps/`](https://github.com/iice257/Skills-quickstarter/tree/main/mcps) | MCP config examples. |
 
 ## Scenario Bundles
 
 | Scenario | Best for | Link |
 | --- | --- | --- |
-| Lightweight quickstart | Small, useful starter setup without installing everything. | [Open](https://github.com/iice257/Skills/tree/main/categories/lightweight-quickstart) |
-| Full startup | Install the full skill catalog. | [Open](https://github.com/iice257/Skills/tree/main/categories/full-startup) |
-| Web development setup | Frontend, design, browser testing, CI, and deployment. | [Open](https://github.com/iice257/Skills/tree/main/categories/web-development-setup) |
-| Design UI | Premium interface design and redesign work. | [Open](https://github.com/iice257/Skills/tree/main/categories/design-ui) |
-| Frontend visuals | Image-led landing pages, heroes, and visual direction. | [Open](https://github.com/iice257/Skills/tree/main/categories/frontend-visuals) |
-| Browser testing | Browser automation, screenshots, and visual verification. | [Open](https://github.com/iice257/Skills/tree/main/categories/browser-testing) |
-| Debugging | Browser, screenshot, PR checks, and review-comment workflows. | [Open](https://github.com/iice257/Skills/tree/main/categories/debugging) |
-| GitHub CI | GitHub Actions and PR review workflow. | [Open](https://github.com/iice257/Skills/tree/main/categories/github-ci) |
-| Deployment | Vercel, Netlify, and deploy-readiness workflows. | [Open](https://github.com/iice257/Skills/tree/main/categories/deployment) |
-| Cybersec | Security review, ownership mapping, CI, and browser verification. | [Open](https://github.com/iice257/Skills/tree/main/categories/cybersec) |
-| Content media | Images, speech, transcription, screenshots, and publishing. | [Open](https://github.com/iice257/Skills/tree/main/categories/content-media) |
-| Documents office | Documents, PDFs, and transcription-heavy work. | [Open](https://github.com/iice257/Skills/tree/main/categories/documents-office) |
-| AI API | Gemini, image generation, speech, and transcription APIs. | [Open](https://github.com/iice257/Skills/tree/main/categories/ai-api) |
-| Mobile desktop | WinUI, iOS-adjacent MCP references, screenshots, and app workflows. | [Open](https://github.com/iice257/Skills/tree/main/categories/mobile-desktop) |
-| Planning productivity | Idea shaping, skill discovery, handoff, and complete output. | [Open](https://github.com/iice257/Skills/tree/main/categories/planning-productivity) |
-| Official OpenAI | OpenAI provider skills from GitHub and Codex. | [Open](https://github.com/iice257/Skills/tree/main/categories/openai-official) |
-| Claude Code | Anthropic GitHub skills and Claude Code-style skills. | [Open](https://github.com/iice257/Skills/tree/main/categories/claude-code) |
-| Gemini | Gemini CLI GitHub skills and Gemini skills. | [Open](https://github.com/iice257/Skills/tree/main/categories/gemini) |
-| Cursor | Cursor rules/skill locations checked; no `SKILL.md` files found. | [Open](https://github.com/iice257/Skills/tree/main/categories/cursor) |
+| Lightweight quickstart | Small, useful starter setup without installing everything. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/lightweight-quickstart) |
+| Full startup | Install the full skill catalog. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/full-startup) |
+| Web development setup | Frontend, design, browser testing, CI, and deployment. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/web-development-setup) |
+| Design UI | Premium interface design and redesign work. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/design-ui) |
+| Frontend visuals | Image-led landing pages, heroes, and visual direction. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/frontend-visuals) |
+| Browser testing | Browser automation, screenshots, and visual verification. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/browser-testing) |
+| Debugging | Browser, screenshot, PR checks, and review-comment workflows. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/debugging) |
+| GitHub CI | GitHub Actions and PR review workflow. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/github-ci) |
+| Deployment | Vercel, Netlify, and deploy-readiness workflows. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/deployment) |
+| Cybersec | Security review, ownership mapping, CI, and browser verification. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/cybersec) |
+| Content media | Images, speech, transcription, screenshots, and publishing. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/content-media) |
+| Documents office | Documents, PDFs, and transcription-heavy work. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/documents-office) |
+| AI API | Gemini, image generation, speech, and transcription APIs. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/ai-api) |
+| Mobile desktop | WinUI, iOS-adjacent MCP references, screenshots, and app workflows. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/mobile-desktop) |
+| Planning productivity | Idea shaping, skill discovery, handoff, and complete output. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/planning-productivity) |
+| Official OpenAI | OpenAI provider skills from GitHub and Codex. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/openai-official) |
+| Claude Code | Anthropic GitHub skills and Claude Code-style skills. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/claude-code) |
+| Gemini | Gemini CLI GitHub skills and Gemini skills. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/gemini) |
+| Cursor | Cursor rules/skill locations checked; no `SKILL.md` files found. | [Open](https://github.com/iice257/Skills-quickstarter/tree/main/categories/cursor) |
 
 ## MCPs
 
@@ -82,8 +82,8 @@ These are MCP config references, not Codex skills.
 
 | MCP | What it is for | Config |
 | --- | --- | --- |
-| `xcodebuildmcp` | iOS simulator build, run, test, logging, UI automation, and debugging workflows. | [mcps/xcodebuildmcp.json](https://github.com/iice257/Skills/blob/main/mcps/xcodebuildmcp.json) |
-| `cloudflare-api` | Cloudflare API access through the official Cloudflare MCP server. | [mcps/cloudflare-api.json](https://github.com/iice257/Skills/blob/main/mcps/cloudflare-api.json) |
+| `xcodebuildmcp` | iOS simulator build, run, test, logging, UI automation, and debugging workflows. | [mcps/xcodebuildmcp.json](https://github.com/iice257/Skills-quickstarter/blob/main/mcps/xcodebuildmcp.json) |
+| `cloudflare-api` | Cloudflare API access through the official Cloudflare MCP server. | [mcps/cloudflare-api.json](https://github.com/iice257/Skills-quickstarter/blob/main/mcps/cloudflare-api.json) |
 
 ## Notes
 

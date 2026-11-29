@@ -3,7 +3,7 @@
 Images, audio, screenshots, transcription, and publishing workflows.
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/categories/content-media
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/content-media
 ```
 
 | Skill | Why |

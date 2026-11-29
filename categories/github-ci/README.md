@@ -3,7 +3,7 @@
 GitHub Actions, PR review comments, and repo workflow.
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/categories/github-ci
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/categories/github-ci
 ```
 
 | Skill | Why |

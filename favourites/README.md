@@ -14,5 +14,5 @@ Max 6 skills at any given time.
 Paste into your agent:
 
 ```text
-$skill-starter install https://github.com/iice257/Skills/tree/main/favourites
+$skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/favourites
 ```
