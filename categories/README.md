@@ -28,6 +28,7 @@ $skill-starter install https://github.com/iice257/Skills-quickstarter/tree/main/
 | `deployment` | Vercel, Netlify, and deploy readiness. |
 | `cybersec` | Security review and ownership mapping. |
 | `content-media` | Image, audio, transcription, screenshot, and publishing work. |
+| `motion-design` | Launch films, promos, reels, explainers and animated UI demos with HyperFrames. |
 | `documents-office` | Docs, PDFs, and transcription-heavy document work. |
 | `ai-api` | Gemini, OpenAI image/audio, and transcription APIs. |
 | `mobile-desktop` | WinUI, screenshots, and app-adjacent workflows. |
