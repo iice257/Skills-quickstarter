@@ -27,7 +27,8 @@ import {
   Ship,
   Brain,
   AudioWaveform,
-  Clapperboard
+  Clapperboard,
+  Milestone
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
@@ -429,7 +430,7 @@ export const orchestrateV2 = {
 };
 
 export const orchestrationCopy =
-  "Motion design is the new pack: brief in, frame-perfect film out. Alongside it, four originals for how I run agents: sensory mocks up visuals and sounds to pick from before anything gets built, deep-think pressure-tests a design before you commit to it, orchestrate splits the work across model tiers with line-manager review, and ship commits, merges and deploys in one step.";
+  "Motion design is the new pack: brief in, frame-perfect film out. Alongside it, five originals for how I run agents: sensory mocks up visuals and sounds to pick from before anything gets built, deep-think pressure-tests a design before you commit to it, orchestrate splits the work across model tiers with line-manager review, ship commits, merges and deploys in one step, and milestones keeps the ideas worth remembering.";
 
 export const newSkills = [
   {
@@ -487,6 +488,16 @@ export const newSkills = [
     summary:
       "Wraps the ship CLI: picks a commit type from the work, writes a one-sentence summary, then commits, pushes, merges and deploys, and reports a single summary line.",
     includes: ["typed commits", "push and merge", "deploy", "dry-run mode"]
+  },
+  {
+    name: "Milestones",
+    description: "Catches the ideas worth keeping while you build and drafts them for your portfolio.",
+    href: `${repoUrl}/tree/main/originals/milestones`,
+    icon: Milestone,
+    command: installCommand("tree/main/all/milestones"),
+    summary:
+      "When you invent something, reason past a wall or hit a first, the agent finishes the task, notes the moment and shows you a short dated draft in your own voice. Approve the words and it goes into the Milestones section of that project's portfolio page. It also brings the changelog up to date across all your projects.",
+    includes: ["notes moments as they happen", "you approve the words", "dated portfolio entries", "changelog sync"]
   }
 ];
 
