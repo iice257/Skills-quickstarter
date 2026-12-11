@@ -4,6 +4,9 @@
 > **Release note, 29 Nov 2026: new pack, motion design.**
 > - [`motion-design`](https://github.com/iice257/Skills-quickstarter/tree/main/all/motion-design): the 15-skill pipeline I use to make launch films, promos, reels, explainers and animated UI demos with an agent. Brief, URL, script or reference clip in; a storyboard, an HTML timeline and a frame-perfect MP4 out. Built on [HyperFrames](https://github.com/heygen-com/hyperframes) plus [`stageshow`](https://github.com/benjitaylor/skills) for faux product UI.
 >
+> **Added 11 Dec 2026.**
+> - [`milestones`](https://github.com/iice257/Skills-quickstarter/tree/main/all/milestones): notices the ideas, insights and feats worth keeping while you build, drafts them for your portfolio with a date, and publishes them once you approve the words. Also brings your changelogs up to date.
+>
 > **Release note, 9 Nov 2026: new original pack.**
 > - [`sensory`](https://github.com/iice257/Skills-quickstarter/tree/main/all/sensory): prototype before you build. [`visual-brainstorming`](https://github.com/iice257/Skills-quickstarter/tree/main/all/sensory/visual-brainstorming) mocks up 3-5 side-by-side options from your project's real fonts, tokens and images; [`sound-brainstorming`](https://github.com/iice257/Skills-quickstarter/tree/main/all/sensory/sound-brainstorming) synthesises 3-5 Web Audio candidates you can play in context. Pick or remix, then the agent builds the winner.
 >
