@@ -19,3 +19,4 @@ all/ship
 all/orchestrate
 all/deep-think
 all/sensory
+all/milestones
