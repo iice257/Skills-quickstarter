@@ -1,6 +1,9 @@
 # Skill Starter Pack - AI agent/harness essentials
 
 > [!NOTE]
+> **Added 21 Dec 2026.**
+> - [`convo-auto-title`](https://github.com/iice257/Skills-quickstarter/tree/main/all/convo-auto-title): one zero-dependency Python hook that keeps sidebar conversation titles accurate across Antigravity, Claude Code, and Codex on checkpoint turns (`2, 5, 10, 20...`) with zero extra API calls and automatic manual-rename lockout. Source: [iice257/convo-auto-title](https://github.com/iice257/convo-auto-title).
+>
 > **Release note, 29 Nov 2026: new pack, motion design.**
 > - [`motion-design`](https://github.com/iice257/Skills-quickstarter/tree/main/all/motion-design): the 15-skill pipeline I use to make launch films, promos, reels, explainers and animated UI demos with an agent. Brief, URL, script or reference clip in; a storyboard, an HTML timeline and a frame-perfect MP4 out. Built on [HyperFrames](https://github.com/heygen-com/hyperframes) plus [`stageshow`](https://github.com/benjitaylor/skills) for faux product UI.
 >

@@ -28,3 +28,4 @@ For installation, the most reliable paths are the matching canonical copies unde
 | `deep-think` | `all/deep-think` |
 | `sensory` | `all/sensory` |
 | `milestones` | `all/milestones` |
+| `convo-auto-title` | `all/convo-auto-title` |
