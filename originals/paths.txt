@@ -20,3 +20,4 @@ all/orchestrate
 all/deep-think
 all/sensory
 all/milestones
+all/convo-auto-title

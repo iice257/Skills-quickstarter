@@ -28,7 +28,8 @@ import {
   Brain,
   AudioWaveform,
   Clapperboard,
-  Milestone
+  Milestone,
+  Tag
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
@@ -430,7 +431,7 @@ export const orchestrateV2 = {
 };
 
 export const orchestrationCopy =
-  "Motion design is the new pack: brief in, frame-perfect film out. Alongside it, five originals for how I run agents: sensory mocks up visuals and sounds to pick from before anything gets built, deep-think pressure-tests a design before you commit to it, orchestrate splits the work across model tiers with line-manager review, ship commits, merges and deploys in one step, and milestones keeps the ideas worth remembering.";
+  "Motion design is the new pack: brief in, frame-perfect film out. Alongside it, six originals for how I run agents: sensory mocks up visuals and sounds to pick from before anything gets built, deep-think pressure-tests a design before you commit to it, orchestrate splits the work across model tiers with line-manager review, ship commits, merges and deploys in one step, milestones keeps the ideas worth remembering, and convo-auto-title keeps conversation titles accurate across harnesses with zero extra API calls.";
 
 export const newSkills = [
   {
@@ -498,6 +499,16 @@ export const newSkills = [
     summary:
       "When you invent something, reason past a wall or hit a first, the agent finishes the task, notes the moment and shows you a short dated draft in your own voice. Approve the words and it goes into the Milestones section of that project's portfolio page. It also brings the changelog up to date across all your projects.",
     includes: ["notes moments as they happen", "you approve the words", "dated portfolio entries", "changelog sync"]
+  },
+  {
+    name: "Convo auto-title",
+    description: "Keeps sidebar chat titles accurate across Antigravity, Claude Code, and Codex with zero extra API calls.",
+    href: `${repoUrl}/tree/main/originals/convo-auto-title`,
+    icon: Tag,
+    command: installCommand("tree/main/all/convo-auto-title"),
+    summary:
+      "Built-in namers only read your first message. This installs one stdlib Python hook that checks on turns 2, 5, 10, then every 10 (and catches up old chats), only fixing titles that are vague or stale after a topic pivot. Piggybacks on your active turn, skips subagents, and locks out if you rename a chat manually.",
+    includes: ["Antigravity / Claude Code / Codex", "zero extra API calls", "manual-rename lock", "catches up old chats"]
   }
 ];
 
