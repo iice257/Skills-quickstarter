@@ -432,7 +432,7 @@ export const orchestrateV2 = {
 };
 
 export const orchestrationCopy =
-  "Motion design is the new pack: brief in, frame-perfect film out. Alongside it, seven originals for how I run agents: sensory mocks up visuals and sounds to pick from before anything gets built, deep-think pressure-tests a design before you commit to it, orchestrate splits the work across model tiers with line-manager review, ship commits, merges and deploys in one step, milestones keeps the ideas worth remembering, convo-auto-title keeps conversation titles accurate across harnesses with zero extra API calls, and launch turns what you built into posts ready to paste.";
+  "Motion design is the new pack: brief in, frame-perfect film out. Alongside it, seven originals for how I run agents: sensory mocks up visuals and sounds to pick from before anything gets built, deep-think pressure-tests a design before you commit to it, orchestrate splits the work across model tiers with line-manager review, ship commits, merges and deploys in one step, milestones keeps the ideas worth remembering, convo-auto-title keeps conversation titles accurate across harnesses with zero extra API calls, and launch turns what you built into posts and puts them on every platform.";
 
 export const newSkills = [
   {
@@ -513,13 +513,13 @@ export const newSkills = [
   },
   {
     name: "Launch",
-    description: "Turns what you built into posts for X, sized to what it is: a fix, a demo or a full release.",
+    description: "Turns what you built into posts, sized to what it is, and puts them on every platform after one yes.",
     href: `${repoUrl}/tree/main/originals/launch`,
     icon: Megaphone,
     command: installCommand("tree/main/all/launch"),
     summary:
-      "It picks the shape from the work: a one-line note, one post with an image or video, a post with a try-it reply, a roundup of small ships, a demo, a teaser, an update on an earlier post, a thread, or a full release with a video, a quote post and a thread. It gathers the true story, makes the media, and checks length, media and links. Then it opens a page with copy buttons, and you do the posting.",
-    includes: ["nine post shapes", "small fixes to big releases", "checks length, media and links", "copy buttons, you post"]
+      "It picks the shape from the work: a one-line note, one post with an image or video, a post with a try-it reply, a roundup of small ships, a demo, a teaser, an update on an earlier post, a thread, or a full release with a video, a quote post and a thread. It gathers the true story, makes the media, and checks length, media and links. You approve the words once, then it posts to X, Threads, Bluesky, LinkedIn, Facebook, Instagram, TikTok and YouTube through the browser you are signed in to, or gives you a page with copy buttons.",
+    includes: ["nine post shapes", "small fixes to big releases", "a version for each platform", "one yes, posted everywhere"]
   }
 ];
 

@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > **Added 26 Dec 2026.**
-> - [`launch`](https://github.com/iice257/Skills-quickstarter/tree/main/all/launch): turns what you built into posts for X, sized to what it is. Nine shapes, from a one-line fix or a cool demo to a full release with a video, a quote post and a thread. A small Node script with no dependencies checks length, media and links, then opens a page with copy buttons. You do the posting.
+> - [`launch`](https://github.com/iice257/Skills-quickstarter/tree/main/all/launch): turns what you built into posts for X, sized to what it is. Nine shapes, from a one-line fix or a cool demo to a full release with a video, a quote post and a thread. A small Node script with no dependencies checks length, media and links, then opens a page with copy buttons. Say yes to the words and your agent can post it for you on X, Threads, Bluesky, LinkedIn, Facebook, Instagram, TikTok and YouTube, through the browser you are signed in to.
 >
 > **Added 21 Dec 2026.**
 > - [`convo-auto-title`](https://github.com/iice257/Skills-quickstarter/tree/main/all/convo-auto-title): one zero-dependency Python hook that keeps sidebar conversation titles accurate across Antigravity, Claude Code, and Codex on checkpoint turns (`2, 5, 10, 20...`) with zero extra API calls and automatic manual-rename lockout. Source: [iice257/convo-auto-title](https://github.com/iice257/convo-auto-title).
