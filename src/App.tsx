@@ -97,7 +97,8 @@ function App() {
   );
 
   useEffect(() => {
-    if (!window.location.hash) return;
+    // Card links (#launch) are opened by the card itself.
+    if (!sectionKeys.includes(window.location.hash.slice(1) as SectionKey)) return;
 
     const section = getInitialSection();
     window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);

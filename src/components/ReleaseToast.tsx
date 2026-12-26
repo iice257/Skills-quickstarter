@@ -17,7 +17,8 @@ export function ReleaseToast() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    if (wasDismissed()) return;
+    // Someone who followed a link came to see that card, not the release note.
+    if (wasDismissed() || window.location.hash) return;
     const timer = window.setTimeout(() => setVisible(true), 700);
     return () => window.clearTimeout(timer);
   }, []);

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { newSkills, orchestrationCopy } from "../data";
+import { slugify } from "../cardLink";
 import type { MultiSelectControls } from "../types";
 import { OPEN_RELEASE_EVENT } from "../releaseNav";
 import { ExpandableInstallCard } from "./ExpandableInstallCard";
@@ -35,6 +36,7 @@ export function NewSkillsSection({ multiSelect }: NewSkillsSectionProps) {
         {newSkills.map((skill, index) => (
           <ExpandableInstallCard
             key={skill.name}
+            slug={slugify(skill.name)}
             item={{
               title: skill.name,
               description: skill.description,

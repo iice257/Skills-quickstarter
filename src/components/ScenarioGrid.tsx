@@ -2,6 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { useState } from "react";
 import { scenarios } from "../data";
 import { useGridColumns } from "../hooks/useGridColumns";
+import { slugify } from "../cardLink";
 import type { MultiSelectControls } from "../types";
 import { ExpandableInstallCard } from "./ExpandableInstallCard";
 
@@ -37,6 +38,7 @@ export function ScenarioGrid({ multiSelect }: ScenarioGridProps) {
           return (
             <ExpandableInstallCard
               key={scenario.name}
+              slug={`${slugify(scenario.name)}-bundle`}
               item={{
                 title: scenario.name,
                 description: scenario.description,
