@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { favorites } from "../data";
 import { useGridColumns } from "../hooks/useGridColumns";
+import { slugify } from "../cardLink";
 import type { MultiSelectControls } from "../types";
 import { ExpandableInstallCard } from "./ExpandableInstallCard";
 
@@ -39,6 +40,7 @@ export function FavoritesSection({ multiSelect }: FavoritesSectionProps) {
           return (
             <ExpandableInstallCard
               key={favorite.name}
+              slug={slugify(favorite.name)}
               item={{
                 title: favorite.name,
                 description: favorite.description,

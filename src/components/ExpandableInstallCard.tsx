@@ -1,6 +1,7 @@
 import { ArrowRight, Check, X } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import type { KeyboardEvent } from "react";
+import { setCardLink, useCardLink } from "../cardLink";
 import { CopyButton } from "./CopyButton";
 import type { MultiSelectControls } from "../types";
 
@@ -18,6 +19,8 @@ export type ExpandableInstallItem = {
 
 type ExpandableInstallCardProps = {
   item: ExpandableInstallItem;
+  /** The card's own link: /#slug opens it. */
+  slug?: string;
   index: number;
   expanded: boolean;
   hiddenSameRow?: boolean;
@@ -28,15 +31,23 @@ type ExpandableInstallCardProps = {
 
 export function ExpandableInstallCard({
   item,
+  slug,
   index,
   expanded,
   hiddenSameRow = false,
-  onToggle,
+  onToggle: toggleCard,
   multiSelect,
   variant
 }: ExpandableInstallCardProps) {
   const Icon = item.icon;
   const selected = Boolean(multiSelect?.selected[item.command]);
+
+  useCardLink(slug, expanded, toggleCard);
+
+  function onToggle() {
+    if (slug) setCardLink(slug, !expanded);
+    toggleCard();
+  }
 
   function handleKeyDown(event: KeyboardEvent<HTMLElement>) {
     if (event.key === "Enter" || event.key === " ") {
@@ -47,6 +58,7 @@ export function ExpandableInstallCard({
 
   return (
     <article
+      id={slug}
       className={`expand-card ${variant}-card ${expanded ? "expanded" : ""}`}
       role="button"
       tabIndex={0}

@@ -72,6 +72,7 @@ Attaching files: browser tools often take only files from the session's own fold
 ## Voice
 
 - First person, short sentences, plain words. Start with the moment it's for ("Three friends. One group chat. Nobody can pick a film."), not "Excited to announce".
+- Link straight to the thing itself: the feature's or skill's own link, never just the homepage. If it has no link of its own, add one.
 - One idea per post. Specific beats impressive: "photographs the page 1,422 times", not "a powerful pipeline".
 - A fix says what was wrong and what happens now. No drama about a small one.
 - No hashtags, no emoji strings, no em dashes, no "game-changer".

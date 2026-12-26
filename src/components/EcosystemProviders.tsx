@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { providers } from "../data";
 import { useGridColumns } from "../hooks/useGridColumns";
+import { slugify } from "../cardLink";
 import type { MultiSelectControls } from "../types";
 import { ExpandableInstallCard } from "./ExpandableInstallCard";
 
@@ -33,6 +34,7 @@ export function EcosystemProviders({ multiSelect }: EcosystemProvidersProps) {
             return (
               <ExpandableInstallCard
                 key={provider.name}
+                slug={slugify(provider.name)}
                 item={{
                   title: provider.name,
                   description: provider.description,
